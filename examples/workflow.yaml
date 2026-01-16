@@ -1,0 +1,24 @@
+name: "API Health Check"
+trigger: manual
+nodes:
+  - id: "start"
+    type: "log"
+    params:
+      message: "Starting health check..."
+  
+  - id: "check_google"
+    type: "http"
+    params:
+      method: "GET"
+      url: "https://www.google.com"
+
+  - id: "log_success"
+    type: "log"
+    params:
+      message: "Request finished successfully."
+
+connections:
+  - from: "start"
+    to: "check_google"
+  - from: "check_google"
+    to: "log_success"

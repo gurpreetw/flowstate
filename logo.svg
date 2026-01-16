@@ -1,0 +1,53 @@
+<svg width="800" height="450" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="450" fill="#121212"/>
+<path d="M0 225H800" stroke="#1E1E1E" stroke-width="2"/>
+<path d="M225 0V450" stroke="#1E1E1E" stroke-width="2"/>
+<path d="M575 0V450" stroke="#1E1E1E" stroke-width="2"/>
+<path d="M0 112.5H800" stroke="#1E1E1E" stroke-width="2"/>
+<path d="M0 337.5H800" stroke="#1E1E1E" stroke-width="2"/>
+<path d="M112.5 0V450" stroke="#1E1E1E" stroke-width="2"/>
+<path d="M337.5 0V450" stroke="#1E1E1E" stroke-width="2"/>
+<path d="M687.5 0V450" stroke="#1E1E1E" stroke-width="2"/>
+<path d="M450 0V450" stroke="#1E1E1E" stroke-width="2"/>
+<path d="M0 56.25H800" stroke="#1E1E1E" stroke-width="1"/>
+<path d="M0 168.75H800" stroke="#1E1E1E" stroke-width="1"/>
+<path d="M0 281.25H800" stroke="#1E1E1E" stroke-width="1"/>
+<path d="M0 393.75H800" stroke="#1E1E1E" stroke-width="1"/>
+<g filter="url(#filter0_d_1_4)">
+<path d="M400.5 142.5L449 187.5L527 114" stroke="#9B51E0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400.5 225V237C400.5 243.627 405.873 249 412.5 249H486C492.627 249 498 243.627 498 237V153C498 146.373 492.627 141 486 141H471" stroke="#9B51E0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="504" cy="207" r="9" fill="#9B51E0"/>
+<circle cx="462" cy="144" r="9" fill="#9B51E0"/>
+<path d="M390 147C390 147 363 129 324 129C285 129 264 147 264 174C264 201 285 219 324 219C363 219 390 201 390 201" stroke="#2D9CDB" stroke-width="8" stroke-linecap="round"/>
+<path d="M369 135C369 135 351 123 324 123C297 123 282 135 282 156C282 177 297 189 324 189C351 189 369 177 369 177" stroke="#2D9CDB" stroke-width="8" stroke-linecap="round"/>
+<path d="M348 147C348 147 336 141 324 141C312 141 303 147 303 159C303 171 312 177 324 177C336 177 348 171 348 171" stroke="#2D9CDB" stroke-width="8" stroke-linecap="round"/>
+<path d="M298.5 126L313.5 138L298.5 150" stroke="#2D9CDB" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M349.5 204L364.5 216L349.5 228" stroke="#2D9CDB" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g filter="url(#filter1_d_1_4)">
+<text x="214" y="320" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#2D9CDB">FLOW</text>
+<text x="386" y="320" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#9B51E0">STATE</text>
+</g>
+<defs>
+<filter id="filter0_d_1_4" x="244" y="104" width="314" height="175" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="10"/>
+<feGaussianBlur stdDeviation="10"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.176471 0 0 0 0 0.611765 0 0 0 0 0.858824 0 0 0 0.5 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_4"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_4" result="shape"/>
+</filter>
+<filter id="filter1_d_1_4" x="204" y="274" width="390" height="66" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="5"/>
+<feGaussianBlur stdDeviation="5"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.607843 0 0 0 0 0.317647 0 0 0 0 0.878431 0 0 0 0.3 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_4"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_4" result="shape"/>
+</filter>
+</defs>
+</svg>
